@@ -76,6 +76,10 @@ Importable n8n workflow: [n8n/federal-register-ecfr-for-agents-n8n.json](n8n/fed
 
 Importable Make blueprint: [make/federal-register-ecfr-for-agents-make.json](make/federal-register-ecfr-for-agents-make.json). In the Make Scenario Builder, open the three dots menu, choose Import blueprint, and select this file. It uses the Make HTTP module to call the public paid Apify Actor [xsi/federal-register-ecfr-for-agents](https://apify.com/xsi/federal-register-ecfr-for-agents) at `https://api.apify.com/v2/acts/xsi~federal-register-ecfr-for-agents/run-sync-get-dataset-items` with `maxTotalChargeUsd=1`. Replace `YOUR_APIFY_TOKEN` in the Authorization header with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.
 
+## Activepieces flow
+
+Importable Activepieces flow: [activepieces/federal-register-ecfr-for-agents-activepieces.json](activepieces/federal-register-ecfr-for-agents-activepieces.json). In Activepieces, open Automations, choose Import Flow, and select this file. It uses the Activepieces HTTP piece to POST to the public paid Apify Actor [xsi/federal-register-ecfr-for-agents](https://apify.com/xsi/federal-register-ecfr-for-agents) at `https://api.apify.com/v2/acts/xsi~federal-register-ecfr-for-agents/run-sync-get-dataset-items` with `maxTotalChargeUsd=1`. Replace `YOUR_APIFY_TOKEN` in the Authorization header with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.
+
 ## License
 
 MIT
